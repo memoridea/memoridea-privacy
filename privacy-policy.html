@@ -226,6 +226,7 @@
         <li>地図を長押しした場合、その場所の名前を調べるために、長押しした位置をOSの地図サービスに送信します</li>
         <li>バックグラウンドでの位置追跡は行いません</li>
         <li>位置情報の利用は任意で、使わなくても記録できます</li>
+        <li>「いつものばしょ」（「お風呂場」「でんしゃ」のように自分で名前をつけた場所）は、名前だけを端末の中に保存し、外に送りません。そのために位置を取ることもありません</li>
       </ul>
       <div class="highlight">送信された位置情報は、AppleまたはGoogleのプライバシーポリシーに従って扱われます。</div>
     </section>
@@ -235,6 +236,8 @@
       <ul>
         <li>記録に付けた写真と手書きは、画像ファイルとして端末内に保存します</li>
         <li>開発者のサーバーに送信することはありません。だれかとの空間に入れた記録の写真と手書きだけが、iCloudに保存されます（第9項）</li>
+        <li>カメラは、記録の写真を撮るときだけ使います。撮った写真は端末の中に保存し（だれかとの空間に入れた記録は、その空間のiCloudにも保存されます）、開発者に送ることはありません。撮った写真の中の位置の情報は読みません</li>
+        <li>撮った写真を写真アプリにも保存するのは、設定の「とった写真を写真アプリにものこす」をオンにしたときだけです。ひみつの記録の写真は保存しません</li>
       </ul>
     </section>
 
@@ -274,6 +277,7 @@
       <ul>
         <li>だれかとの空間（ふたりの空間・家族グループ）は、えらんだ記録だけを、招いた人と見せ合う機能です。使うかどうかは任意で、入れていない記録が共有されることはありません</li>
         <li>空間に入れた記録（文章・写真・手書き・音声・日時・場所）は、その空間を作った人のiCloudに保存され、Appleのサービスを通じて、招いた人だけが見られます</li>
+        <li>空間に入れた記録に「いつものばしょ」がついているときは、その場所の名前も記録の一部として、空間のメンバーに見えます。自分の「いつものばしょ」の一覧そのものは共有しません</li>
         <li>空間のメンバーには、iCloudに登録されている名前が表示されることがあります</li>
         <li>開発者は、空間の中身を見ることができません</li>
         <li>空間を作った人が共有をやめたとき、または空間から抜けたときは、ほかの人の記録は、次に同期したときに相手の端末のアプリから消えます。自分の記録は、自分の端末にのこります</li>
@@ -337,6 +341,7 @@
         <li>When you long-press the map, the pressed location is sent to the operating system's map service to look up its name</li>
         <li>No background location tracking occurs</li>
         <li>Using location is optional; you can create entries without it</li>
+        <li>“My spots” (places you name yourself, like “bath” or “train”) are saved as names on your device only and are never sent anywhere. No location is collected for them</li>
       </ul>
       <div class="highlight">Location sent to these services is handled under the privacy policy of Apple or Google.</div>
     </section>
@@ -346,6 +351,8 @@
       <ul>
         <li>Photos and drawings attached to entries are stored on your device as image files</li>
         <li>They are never sent to a server of the developer. Only photos and drawings in entries you put in a shared space are stored in iCloud (section 9)</li>
+        <li>The camera is used only when you take a photo for an entry. Photos you take are stored on your device (and, for entries you put in a shared space, in that space's iCloud) and are never sent to the developer. Location data inside the photo is not read</li>
+        <li>Photos you take are saved to the Photos app only if you turn on “Also save photos I take to Photos” in Settings. Photos in secret entries are never saved there</li>
       </ul>
     </section>
 
@@ -385,6 +392,7 @@
       <ul>
         <li>Shared spaces (including family groups) let you share only the entries you choose with people you invite. Using them is optional, and entries you don't put in a space are never shared</li>
         <li>Entries in a space (text, photos, drawings, audio, dates and places) are stored in the iCloud account of the person who created the space and, through Apple's service, can be seen only by the people invited</li>
+        <li>If an entry in a space has one of “My spots”, the spot's name is part of that entry and members of the space can see it. Your list of spots itself is not shared</li>
         <li>Members of a space may see the name registered with your iCloud account</li>
         <li>The developer cannot see what is in a space</li>
         <li>When the creator stops sharing, or someone leaves, other people's entries are removed from the app on that person's device the next time it syncs. Your own entries stay on your device</li>
