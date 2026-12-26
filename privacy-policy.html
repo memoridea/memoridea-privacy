@@ -181,7 +181,7 @@
   <!-- ── 日本語 ── -->
   <div id="lang-ja" class="lang-section active">
     <h1>プライバシーポリシー</h1>
-    <p class="updated">最終更新日：2026年12月23日</p>
+    <p class="updated">最終更新日：2026年12月26日</p>
 
     <section>
       <h2><span class="num">1</span>アプリで扱う情報</h2>
@@ -190,7 +190,7 @@
         <li>写真（ユーザーが任意で選択した画像。背景に選んだ写真を含みます）</li>
         <li>手書き（アプリ内で描いた絵やメモ）</li>
         <li>声の記録（「声をのこす」で録音したときのみ。任意。録音のときだけマイクを使います）</li>
-        <li>位置情報（「現在地を記録」を押したとき、または地図で場所を選んだときのみ。任意）</li>
+        <li>位置情報（記録をつくるとき、または地図で場所を選んだときのみ。任意）</li>
         <li>記録日時</li>
         <li>カレンダーの予定（設定でカレンダーの機能をオンにしたときのみ。任意）</li>
         <li>サブスクリプションの購入状況と、その確認に使う匿名のID</li>
@@ -224,11 +224,13 @@
     <section>
       <h2><span class="num">4</span>位置情報について</h2>
       <ul>
-        <li>現在地は、記録作成時に「現在地を記録」ボタンを押した場合に、その時1回だけ取得します</li>
+        <li>現在地は、記録をつくる画面を開いたときに1回だけ取得し、その記録につけます。外したあとや、自動でつける設定がオフのときは、場所のボタンを押した場合にだけ取得します</li>
+        <li>設定の「現在地を自動でつける」をオフにすると、自動では取得しません。つけた場所は、記録ごとに外せます</li>
+        <li>記録につけた場所は、お使いの端末の中に保存します（だれかとの空間に入れた記録は、その空間のiCloudにも保存され、メンバーに見えます）。開発者に送ることはありません</li>
         <li>場所の名前を表示するため、記録時の位置をOSの地図サービス（iPhoneではApple、AndroidではGoogle）に送信します</li>
         <li>「ちず」で地図を表示するとき、表示する範囲などの位置がOSの地図サービスに送信されます</li>
         <li>地図を長押しした場合、その場所の名前を調べるために、長押しした位置をOSの地図サービスに送信します</li>
-        <li>バックグラウンドでの位置追跡は行いません</li>
+        <li>アプリを使っていないときに位置を取得したり、位置を追跡したりすることはありません</li>
         <li>位置情報の利用は任意で、使わなくても記録できます</li>
         <li>「いつものばしょ」（「お風呂場」「でんしゃ」のように自分で名前をつけた場所）は、名前だけを端末の中に保存し、外に送りません。そのために位置を取ることもありません</li>
       </ul>
@@ -314,7 +316,7 @@
   <!-- ── English ── -->
   <div id="lang-en" class="lang-section">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 23, 2026</p>
+    <p class="updated">Last updated: December 26, 2026</p>
 
     <section>
       <h2><span class="num">1</span>Information the App Handles</h2>
@@ -357,11 +359,13 @@
     <section>
       <h2><span class="num">4</span>Location Information</h2>
       <ul>
-        <li>Your current location is read once, only when you tap the "Record Location" button while creating an entry</li>
+        <li>Your current location is read once when you open the screen to create an entry, and is added to that entry. After you remove it, or when automatic location is turned off, it is read only when you tap the location button</li>
+        <li>You can turn off “Add my location automatically” in Settings, and you can remove the location from any entry</li>
+        <li>The location of an entry is stored on your device (entries you put in a shared space are also stored in that space's iCloud and are visible to its members). It is never sent to the developer</li>
         <li>To show a place name, the location of the entry is sent to the operating system's map service (Apple on iPhone, Google on Android)</li>
         <li>When the map is displayed, the area being shown is sent to the operating system's map service</li>
         <li>When you long-press the map, the pressed location is sent to the operating system's map service to look up its name</li>
-        <li>No background location tracking occurs</li>
+        <li>Your location is never read or tracked while you are not using the app</li>
         <li>Using location is optional; you can create entries without it</li>
         <li>“My spots” (places you name yourself, like “bath” or “train”) are saved as names on your device only and are never sent anywhere. No location is collected for them</li>
       </ul>
